@@ -1,17 +1,20 @@
 .background{
     background-color: hsl(47, 88%, 63%);
+    padding-top: 90px;
+    padding-left: 590px;
 }
 
 .card{
     width: 350px;
-    height: 500px;
+    height: 800px;
     background: #fff;
     border-radius: 12px;
     display: grid;
     place-items: center;
-    height: 70vh;
-    margin: 0;
-    box-shadow: black;
+    height: 73vh;
+    
+    container-type: inline-size;
+    
 }
 
 .card-image{
@@ -31,9 +34,34 @@
     
 }
 
-
-
-.aligned-text2{
-
+.Greg-image{
+    width: 50%;
+    max-width: 400px;
+    object-fit: cover;
+    vertical-align: middle;
+    padding-right: 1px;
+    float: left;
+    position: relative;
+    left: -20px;
+    margin-bottom: 100px;
     
+    
+}
+
+.wrapper{
+    padding: 0 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 1rem;
+}
+
+.text-name{
+    flex: 1;
+    float: left;
+    position: relative;
+    left: -65px;
+    margin-bottom: 95px;
+    margin-left: 5px;
 }
